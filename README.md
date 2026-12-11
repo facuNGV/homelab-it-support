@@ -22,7 +22,7 @@ Practicar Active Directory, Windows Server y Linux en un entorno virtual y docum
 ## 📚 Laboratorios
 ### Windows Server
 - [x] [Lab 01: Instalación y configuración inicial](labs/01-instalacion-windows-server.md)
-- [ ] [Lab 02: Promover a Domain Controller](labs/02-domain-controller.md)
+- [x] [Lab 02: Promover a Domain Controller](labs/02-domain-controller.md)
 - [ ] [Lab 03: DNS y DHCP](labs/03-dns-dhcp.md)
 - [ ] [Lab 04: Unir un cliente al dominio](labs/04-unir-cliente.md)
 
