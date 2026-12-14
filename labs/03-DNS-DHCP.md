@@ -40,8 +40,7 @@ Configurar DNS (zona inversa y registros) y DHCP (ámbito, exclusiones y reserva
    ![Exclusión](../images/Lab03-B-Exclusion.png)
 
 ## 📌 Pendiente
-- [ ] Crear una reserva DHCP para `CLIENT01`.
-La reserva requiere conocer la dirección MAC de CLIENT01, se crea en el Lab04.
+- [x] Crear una reserva DHCP para `CLIENT01`. La reserva requiere conocer la dirección MAC de CLIENT01.
 
 ## ✅ Verificación
 ```powershell
